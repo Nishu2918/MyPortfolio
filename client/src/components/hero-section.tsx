@@ -75,7 +75,7 @@ export default function HeroSection() {
           <div className="relative animate-slide-up">
             <img 
               src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=1000" 
-              alt="Professional developer workspace" 
+              alt="Nishanth H S - Software Developer from Mysore" 
               className="rounded-2xl shadow-2xl w-full h-auto"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-blue-600/20 to-transparent rounded-2xl"></div>
