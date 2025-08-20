@@ -88,26 +88,26 @@ export default function ContactSection() {
     {
       icon: <Mail className="w-6 h-6" />,
       label: "Email",
-      value: "alex@example.com",
-      href: "mailto:alex@example.com"
+      value: "nishanthhs8@gmail.com",
+      href: "mailto:nishanthhs8@gmail.com"
     },
     {
       icon: <Phone className="w-6 h-6" />,
       label: "Phone",
-      value: "+1 (234) 567-8900",
-      href: "tel:+1234567890"
+      value: "+91 6366294085",
+      href: "tel:+916366294085"
     },
     {
       icon: <MapPin className="w-6 h-6" />,
       label: "Location",
-      value: "San Francisco, CA",
+      value: "Mysore, Karnataka",
       href: null
     }
   ];
 
   const socialLinks = [
-    { icon: <Github className="w-6 h-6" />, href: "https://github.com", label: "GitHub" },
-    { icon: <Linkedin className="w-6 h-6" />, href: "https://linkedin.com", label: "LinkedIn" },
+    { icon: <Github className="w-6 h-6" />, href: "https://github.com/Nishu2918/", label: "GitHub" },
+    { icon: <Linkedin className="w-6 h-6" />, href: "https://www.linkedin.com/in/nishanth-hs", label: "LinkedIn" },
     { icon: <Twitter className="w-6 h-6" />, href: "https://twitter.com", label: "Twitter" },
     { icon: <Dribbble className="w-6 h-6" />, href: "https://dribbble.com", label: "Dribbble" },
   ];

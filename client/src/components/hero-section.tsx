@@ -17,16 +17,15 @@ export default function HeroSection() {
             <div className="space-y-4">
               <p className="text-blue-600 font-medium text-lg">Hello, I'm</p>
               <h1 className="text-4xl md:text-6xl font-bold text-slate-900 leading-tight">
-                Alex Chen
+                Nishanth H S
               </h1>
               <h2 className="text-2xl md:text-3xl font-light text-slate-600">
-                Full Stack Developer
+                Software Developer
               </h2>
             </div>
             
             <p className="text-lg text-slate-600 max-w-xl leading-relaxed">
-              I create exceptional digital experiences through clean code and thoughtful design. 
-              Passionate about building scalable web applications that make a difference.
+              Turning ideas into code, and code into solutions — a developer passionate about learning, building, and innovating.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4">
@@ -49,7 +48,7 @@ export default function HeroSection() {
             
             <div className="flex space-x-6 pt-4">
               <a 
-                href="https://github.com" 
+                href="https://github.com/Nishu2918/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="text-slate-400 hover:text-blue-600 transition-colors duration-200"
@@ -57,7 +56,7 @@ export default function HeroSection() {
                 <Github size={28} />
               </a>
               <a 
-                href="https://linkedin.com" 
+                href="https://www.linkedin.com/in/nishanth-hs" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="text-slate-400 hover:text-blue-600 transition-colors duration-200"
@@ -65,15 +64,7 @@ export default function HeroSection() {
                 <Linkedin size={28} />
               </a>
               <a 
-                href="https://twitter.com" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="text-slate-400 hover:text-blue-600 transition-colors duration-200"
-              >
-                <Twitter size={28} />
-              </a>
-              <a 
-                href="mailto:alex@example.com"
+                href="mailto:nishanthhs8@gmail.com"
                 className="text-slate-400 hover:text-blue-600 transition-colors duration-200"
               >
                 <Mail size={28} />

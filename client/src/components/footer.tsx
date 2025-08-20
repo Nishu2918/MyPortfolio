@@ -18,10 +18,10 @@ export default function Footer() {
   ];
 
   const socialLinks = [
-    { icon: <Github className="w-5 h-5" />, href: "https://github.com", label: "GitHub" },
-    { icon: <Linkedin className="w-5 h-5" />, href: "https://linkedin.com", label: "LinkedIn" },
+    { icon: <Github className="w-5 h-5" />, href: "https://github.com/Nishu2918/", label: "GitHub" },
+    { icon: <Linkedin className="w-5 h-5" />, href: "https://www.linkedin.com/in/nishanth-hs", label: "LinkedIn" },
     { icon: <Twitter className="w-5 h-5" />, href: "https://twitter.com", label: "Twitter" },
-    { icon: <Mail className="w-5 h-5" />, href: "mailto:alex@example.com", label: "Email" },
+    { icon: <Mail className="w-5 h-5" />, href: "mailto:nishanthhs8@gmail.com", label: "Email" },
   ];
 
   const scrollToSection = (sectionId: string) => {
@@ -37,10 +37,10 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="md:col-span-2">
             <h3 className="text-2xl font-bold bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent mb-4">
-              Alex Chen
+              Nishanth H S
             </h3>
             <p className="text-slate-400 mb-6 max-w-md">
-              Passionate developer creating exceptional digital experiences through clean code and thoughtful design.
+              Turning ideas into code, and code into solutions — a developer passionate about learning, building, and innovating.
             </p>
             <div className="flex space-x-4">
               {socialLinks.map((link, index) => (
@@ -88,7 +88,7 @@ export default function Footer() {
         
         <div className="border-t border-slate-800 mt-8 pt-8 text-center">
           <p className="text-slate-400">
-            © {currentYear} Alex Chen. All rights reserved.
+            © {currentYear} Nishanth H S. All rights reserved.
           </p>
         </div>
       </div>

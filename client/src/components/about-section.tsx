@@ -2,7 +2,7 @@ import { Code, Server, Cloud } from "lucide-react";
 
 export default function AboutSection() {
   const skills = [
-    "React", "Node.js", "TypeScript", "Python", "AWS", "Docker"
+    "JavaScript", "React", "Node.js", "Python", "Git", "MongoDB"
   ];
 
   const skillCategories = [
@@ -38,7 +38,7 @@ export default function AboutSection() {
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">About Me</h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-            Passionate developer with expertise in modern web technologies and a love for creating beautiful, functional applications.
+            Software developer based in Mysore, passionate about learning, building, and innovating with modern technologies.
           </p>
         </div>
         
@@ -47,10 +47,10 @@ export default function AboutSection() {
             <h3 className="text-2xl font-semibold text-slate-900">My Story</h3>
             <div className="space-y-4 text-slate-600 leading-relaxed">
               <p>
-                With over 5 years of experience in full-stack development, I specialize in creating scalable web applications using React, Node.js, and modern cloud technologies. My journey began with a computer science degree and has evolved through various exciting projects and collaborations.
+                As a software developer, I'm passionate about turning ideas into code and creating solutions that make a difference. I enjoy working with modern web technologies and am always eager to learn new tools and frameworks.
               </p>
               <p>
-                I believe in writing clean, maintainable code and staying current with the latest industry trends. When I'm not coding, you can find me contributing to open-source projects or exploring new technologies that push the boundaries of web development.
+                I believe in writing clean, maintainable code and staying current with the latest industry trends. I love the process of problem-solving through code and building applications that provide real value to users.
               </p>
             </div>
             

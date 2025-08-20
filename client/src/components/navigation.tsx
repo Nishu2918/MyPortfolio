@@ -50,7 +50,7 @@ export default function Navigation() {
         <div className="flex justify-between items-center h-16">
           <div className="flex-shrink-0">
             <span className="text-xl font-bold bg-gradient-to-r from-blue-600 to-blue-800 bg-clip-text text-transparent">
-              Alex Chen
+              Nishanth H S
             </span>
           </div>
 
@@ -74,7 +74,7 @@ export default function Navigation() {
                 onClick={() => {
                   const link = document.createElement("a");
                   link.href = "/resume.pdf";
-                  link.download = "Alex_Chen_Resume.pdf";
+                  link.download = "Nishanth_HS_Resume.pdf";
                   link.click();
                 }}
                 className="bg-blue-600 text-white hover:bg-blue-700"
@@ -118,7 +118,7 @@ export default function Navigation() {
                 onClick={() => {
                   const link = document.createElement("a");
                   link.href = "/resume.pdf";
-                  link.download = "Alex_Chen_Resume.pdf";
+                  link.download = "Nishanth_HS_Resume.pdf";
                   link.click();
                   setIsOpen(false);
                 }}
